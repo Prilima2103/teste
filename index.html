@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Meu Site</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: #f8f8f8;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: #0077cc;
+            color: white;
+            padding: 20px;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        /* GRID RESPONSIVO */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 25px;
+            padding: 30px;
+            max-width: 1400px;
+            margin: 30px auto;
+            border-radius: 15px;
+            background: linear-gradient(135deg, #0077cc, #00b4d8, #90e0ef);
+        }
+
+        .img-container {
+            position: relative;
+            overflow: hidden;
+            border-radius: 15px;
+            box-shadow: 0px 6px 14px rgba(0,0,0,0.3);
+        }
+
+        /* TAMANHO PADRÃO MAIOR */
+        .img-container img {
+            width: 100%;
+            height: 350px; /* altura fixa */
+            object-fit: cover;
+            transition: transform 0.5s ease;
+            border-radius: 15px;
+            display: block;
+        }
+
+        /* Efeito de zoom */
+        .img-container:hover img {
+            transform: scale(1.1);
+        }
+
+        /* Texto sobreposto */
+        .img-text {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(0,0,0,0.6);
+            color: #fff;
+            font-size: 16px;
+            padding: 12px;
+            text-align: center;
+            opacity: 0;
+            transform: translateY(100%);
+            transition: all 0.5s ease;
+            border-radius: 0 0 15px 15px;
+        }
+
+        .img-container:hover .img-text {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Texto fixo abaixo da imagem */
+        .caption {
+            margin-top: 10px;
+            font-size: 18px;
+            color: #fff;
+            font-weight: bold;
+            text-shadow: 1px 1px 2px #000;
+        }
+
+        main {
+            margin: 30px;
+            font-size: 20px;
+        }
+
+        button {
+            padding: 12px 24px;
+            border: none;
+            background: #0077cc;
+            color: white;
+            font-size: 18px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.3s;
+            margin-bottom: 50px;
+        }
+
+        button:hover {
+            background: #005fa3;
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h1>EQUIDADE +</h1>
+</header>
+
+<!-- GRID DE IMAGENS -->
+<div class="gallery">
+    <div class="img-container">
+        <img src="https://www.feebpr.org.br/images/media/1396318447628f58796a9aa.jpg">
+        <div class="img-text">A igualdade de gênero é um princípio fundamental que busca garantir que homens e mulheres tenham os mesmos direitos, oportunidades e tratamento em todas as esferas da vida, eliminando estereótipos e barreiras que limitam o potencial de ambos os gêneros. É um direito humano essencial e um pilar para o desenvolvimento sustentável e a construção de sociedades justas e pacíficas. </div>
+        <div class="caption">IGUALDADE DE GENERO</div>
+
+    </div>
+
+    <div class="img-container">
+        <img src="https://jornaldeabrantes.sapo.pt/pic/850x460/_5a1c21186ad04_5da58c8578f87.jpg">
+        <div class="img-text">Quebra de estereótipos: combater a ideia de que certas profissões são “de homem” ou “de mulher”.
+Capacitação profissional: oferecer cursos e treinamentos que permitam às mulheres competir em igualdade de condições no mercado.
+Incentivo à liderança feminina: programas educacionais que desenvolvem habilidades de liderança e autoconfiança.
+</div>
+        <div class="caption">QUEBRA DE ESTERIOTIPOS</div>
+    </div>
+
+    <div class="img-container">
+        <img src="https://s2-g1.glbimg.com/YoF26uZQ8KL9xGJEQlgw2gY9LD8=/0x0:800x450/1000x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2021/Z/g/tcVbxNST20Ogv2na6pLQ/curso-800.jpg">
+        <div class="img-text">Agressões ou abusos físicos, psicológicos, sexuais ou econômicos cometidos contra uma pessoa por causa do seu gênero.
+Inclui também assédio moral e sexual no ambiente de trabalho.
+Pode ocorrer tanto dentro do local de trabalho quanto fora dele, afetando a vida profissional.
+</div>
+        <div class="caption">VIOLENCIA DE GENERO</div>
+    </div>
+
+    <div class="img-container">
+        <img src="https://jornal.usp.br/wp-content/uploads/2023/03/20230310_igualdade-genero.jpg">
+        <div class="img-text">Políticas internas de tolerância zero: códigos de conduta claros e punições para agressores.
+Canais seguros de denúncia: sigilo garantido e proteção contra retaliação.
+Treinamento e conscientização: campanhas internas sobre assédio e respeito.Apoio psicológico e jurídico: programas para vítimas continuarem suas carreiras sem prejuízo.
+Parcerias com órgãos públicos: integração com delegacias especializadas e serviços de proteção.
+
+</div>
+        <div class="caption">PARTICIPAÇÃO DE TODOS</div>
+    </div>
+
+    <div class="img-container">
+        <img src="https://jcam.com.br/wp-content/uploads/2021/05/xx_RXfNeA9.jpg.1200x0_q85_upscale.jpg.webp">
+        <div class="img-text">Educação inclusiva: incentivar igualdade de oportunidades desde a escola.
+Modelos inspiradores: promover visibilidade de mulheres bem-sucedidas em diferentes áreas.
+Campanhas de conscientização: mídia, redes sociais e empresas unidas contra estereótipos.
+Envolvimento dos homens: diálogo e participação ativa em iniciativas de equidade.
+Valorização do cuidado: reconhecer que tarefas domésticas e de cuidado são trabalho e devem ser compartilhadas.
+</div>
+        <div class="caption">Progresso feminino</div>
+    </div>
+<div class="img-container">
+        <img src="https://www.elmundodemapfre.com/wp-content/uploads/2023/07/denuncia-1050x450-1.jpg">
+        <div class="img-text">No Brasil, existem órgãos públicos, canais de denúncia e serviços de apoio para casos relacionados à violência de gênero, assédio, discriminação e violações no ambiente de trabalho.</div>
+        <div class="caption">DENUNCIE</div>    
+  
+<script>
+    document.getElementById('myButton').addEventListener('click', function() {
+        alert('disque 180 CENTRAL DE ATENDIMENTO A MULHER');
+   
+</body>
+</html>
+
+
+<head>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+
+
+
+</script>
+
+</body>
+</html>
+
